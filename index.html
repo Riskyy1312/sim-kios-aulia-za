@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#081534">
+  <title>SIM Kios AULIA ZA</title>
+  <meta name="description" content="Demo sistem informasi penjualan, stok, dan laporan Kios AULIA ZA. Berjalan sepenuhnya di peramban dengan data contoh.">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/komponen.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#/beranda">
+      SIM Kios AULIA ZA
+    </a>
+
+    <nav class="nav-main" aria-label="Navigasi utama">
+      <a href="#/beranda" data-rute="#/beranda" data-ikon="beranda">Beranda</a>
+      <a href="#/kasir" data-rute="#/kasir" data-ikon="kasir">Kasir</a>
+      <a href="#/stok" data-rute="#/stok" data-ikon="stok">Stok Barang</a>
+      <a href="#/laporan" data-rute="#/laporan" data-ikon="laporan">Laporan</a>
+      <a href="#/abc" data-rute="#/abc" data-ikon="abc">Analisis ABC</a>
+    </nav>
+  </aside>
+
+  <main id="konten" class="konten" tabindex="-1">
+    <noscript>
+      <p class="pesan-noscript">Aplikasi ini membutuhkan JavaScript. Aktifkan JavaScript di browser, lalu muat ulang halaman.</p>
+    </noscript>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

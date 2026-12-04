@@ -1,0 +1,19 @@
+{
+  "name": "SIM Kios AULIA ZA",
+  "short_name": "Kios AULIA ZA",
+  "description": "Sistem informasi penjualan, stok, dan laporan Kios AULIA ZA.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#DDD8CA",
+  "theme_color": "#081534",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

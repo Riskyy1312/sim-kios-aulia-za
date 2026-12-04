@@ -1,0 +1,146 @@
+/* SIM Kios AULIA ZA — token warna (Tahap 21).
+   Satu-satunya sumber warna. Palet resmi: docs/UI-WARNA.md.
+   File lain hanya boleh memakai variabel di sini, bukan nilai warna langsung. */
+
+:root {
+  /* Palet dasar */
+  --bg: #F8F7F3;
+  --surface: rgba(8, 21, 52, 0.92);
+  --surface-sorot: rgba(20, 38, 82, 0.92);
+  --surface-pekat: rgba(8, 21, 52, 0.96);
+  --kartu-peringatan: rgba(128, 0, 0, 0.92);
+  --kartu-peringatan-garis: rgba(255, 255, 255, 0.25);
+  --warna-ivory: #FFFFF0;
+  --warna-teks-panel: #FFFFFF;
+  --warna-teks-panel-redup: rgba(255, 255, 255, 0.76);
+  --warna-teks-latar: #081534;
+  --warna-teks-latar-redup: #4F5B78;
+
+  /* Aliases lama agar seluruh file tetap memakai token */
+  --warna-latar: var(--bg);
+  --warna-panel: var(--surface);
+  --warna-sorotan: var(--surface-sorot);
+
+  /* Garis dan lapisan di dalam panel */
+  --warna-garis-panel: rgba(255, 255, 255, 0.14);
+  --warna-garis-tabel: rgba(255, 255, 255, 0.14);
+  --warna-garis-isian: rgba(255, 255, 255, 0.35);
+  --warna-placeholder-panel: rgba(255, 255, 255, 0.7);
+  --warna-hover-baris: rgba(255, 255, 255, 0.08);
+  --warna-isi-panel: rgba(255, 255, 255, 0.1);
+  --warna-isi-panel-redup: rgba(255, 255, 255, 0.06);
+  --warna-isi-panel-hover: rgba(255, 255, 255, 0.14);
+
+  /* Warna status di atas card gelap (badge, peringatan, pill) */
+  --warna-sukses: #8BE0A4;
+  --warna-peringatan: #FFD479;
+  --warna-bahaya: #FFA89C;
+  --warna-info: #9CC4FF;
+  --sukses-bg: rgba(139, 224, 164, 0.08);
+  --sukses-garis: rgba(139, 224, 164, 0.45);
+  --peringatan-bg: rgba(255, 212, 121, 0.08);
+  --peringatan-garis: rgba(255, 212, 121, 0.45);
+  --bahaya-bg: rgba(255, 168, 156, 0.08);
+  --bahaya-garis: rgba(255, 168, 156, 0.45);
+  --info-bg: rgba(156, 196, 255, 0.08);
+  --info-garis: rgba(156, 196, 255, 0.45);
+
+  /* Warna status di atas latar krem (pill dan ikon koneksi) */
+  --koneksi-bg: #E1E9DA;
+  --koneksi-teks: #2E6B35;
+  --koneksi-garis: rgba(46, 107, 53, 0.35);
+  --koneksi-bahaya-bg: #F2D9D2;
+  --koneksi-bahaya-teks: #9E3626;
+  --koneksi-bahaya-garis: rgba(158, 54, 38, 0.35);
+
+  /* Badge Habis: latar solid, teks gelap, selalu dengan ikon */
+  --habis-bg: #FFA89C;
+  --habis-teks: #4A0000;
+
+  /* Liquid glass di dalam card dan navigasi */
+  --kaca-isi: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05));
+  --kaca-isi-utama: linear-gradient(135deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.1));
+  --kaca-isi-bahaya: linear-gradient(135deg, rgba(128, 0, 0, 0.3), rgba(128, 0, 0, 0.18));
+  --kaca-tepi: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.85),
+    rgba(255, 255, 255, 0.12) 50%,
+    rgba(255, 255, 255, 0.6)
+  );
+  --kaca-tepi-utama: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.95),
+    rgba(255, 255, 255, 0.25) 50%,
+    rgba(255, 255, 255, 0.75)
+  );
+  --kaca-tepi-bahaya: linear-gradient(
+    135deg,
+    rgba(255, 168, 156, 0.75),
+    rgba(255, 168, 156, 0.15) 50%,
+    rgba(255, 168, 156, 0.55)
+  );
+  --kaca-bayang-dalam: inset 0 1px 1px rgba(255, 255, 255, 0.45),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.15);
+  --kaca-bayang: 0 8px 20px rgba(0, 0, 0, 0.25);
+  --kaca-blur: blur(8px) saturate(160%);
+  --kaca-sorot: 0 0 0 1px rgba(255, 255, 255, 0.35), 0 0 24px rgba(255, 255, 255, 0.3);
+  --kaca-solid: #1B2C5C;
+  --tombol-bahaya-latar: var(--kaca-isi-bahaya);
+  --tombol-bahaya-teks: #FFA89C;
+  --tombol-bahaya-solid: #5B1A1A;
+
+  /* Nilai tunggal untuk keadaan yang tidak memakai gradasi */
+  --kaca-latar: rgba(255, 255, 255, 0.16);
+  --kaca-garis: rgba(255, 255, 255, 0.45);
+  --kaca-utama-garis: rgba(255, 255, 255, 0.65);
+  --tombol-bahaya-garis: rgba(255, 168, 156, 0.6);
+
+  /* Liquid glass di atas latar krem */
+  --kaca-isi-muda: linear-gradient(135deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.2));
+  --kaca-tepi-muda: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.95),
+    rgba(8, 21, 52, 0.25) 50%,
+    rgba(255, 255, 255, 0.8)
+  );
+  --kaca-bayang-dalam-muda: inset 0 1px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -1px 1px rgba(8, 21, 52, 0.1);
+  --kaca-bayang-muda: 0 8px 20px rgba(8, 21, 52, 0.18);
+  --kaca-sorot-muda: 0 0 20px rgba(8, 21, 52, 0.3);
+  --kaca-solid-muda: #F2EFE4;
+  --latar-tombol: rgba(255, 255, 255, 0.35);
+  --latar-tombol-hover: rgba(255, 255, 255, 0.45);
+  --latar-tombol-garis: rgba(8, 21, 52, 0.25);
+  --latar-tombol-aktif: rgba(8, 21, 52, 0.88);
+  --latar-tombol-solid: #081534;
+
+  /* Menu aktif, grafik, scrollbar, dan fokus */
+  --menu-aktif: rgba(255, 255, 255, 0.14);
+  --grafik-jalur: rgba(255, 255, 255, 0.1);
+  --grafik-awal: #FFFFF0;
+  --grafik-akhir: #C9D1EA;
+  --scrollbar-latar: rgba(8, 21, 52, 0.35);
+  --scrollbar-panel: rgba(255, 255, 255, 0.35);
+  /* Tombol Tambah barang melayang: gelap di atas latar apa pun. */
+  --tombol-melayang-latar: rgba(8, 21, 52, 0.94);
+  --fokus-panel: #FFFFF0;
+  --fokus-latar: #081534;
+
+  /* Gerak iOS dan skeleton */
+  --ios: cubic-bezier(0.32, 0.72, 0, 1);
+  --ios-pantul: cubic-bezier(0.34, 1.3, 0.64, 1);
+  --dur-kecil: 500ms;
+  --dur-sedang: 800ms;
+  --dur-besar: 1100ms;
+  --skeleton-dasar-panel: rgba(255, 255, 255, 0.08);
+  --skeleton-dasar-latar: rgba(8, 21, 52, 0.08);
+  --skeleton-kilau: rgba(255, 255, 255, 0.18);
+
+  /* Tirai dialog, tumpukan, dan gaya cetak */
+  --tirai-dialog: rgba(8, 21, 52, 0.55);
+  --kaca-blur-lapisan: blur(16px) saturate(140%);
+  --cetak-latar: #FFFFFF;
+  --cetak-teks: #000000;
+  --cetak-garis: #B3B3B3;
+  --cetak-kepala: #EFEFEF;
+}
